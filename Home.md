@@ -75,33 +75,33 @@ The main contributions of this environment and that differentiate it from other 
 
 The ProOF allows for its users the development of code in different programming languages. The structure of the ProOF is composed of two types of modules, called Client and Abstract. The Client module contain a set of classes, implemented in Java, responsible for tasks that enable the execution and integration of user code with other codes already implemented. Abstract are several distinct modules, each of which contains codes implemented in the programming languages ​​supported by ProOF. Currently, the proof supports the programming languages ​​Java and C++. The Abstract modules are responsible for formatting the input and output of the code developed by the user so they can be interpreted by the Client module. Soon, the Abstract module provides the interface with which the user code developed in a particular language will communicate with Client module in Java. The figure below illustrates the current structure of ProOF, where the module Client  interacts with the Abstract  modules already developed in C++ and Java.
 
-!{width: 40%}http://lcrserver.icmc.usp.br/attachments/download/208/proof-modules.png!
+<img src="https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/proof-modules.png" align="center" width="600" >
 
 Thus the user must implement your code by according with the steps previously defined in Abstract module for one of the programing languages. These steps enable the "Client" module to communicate properly with the codes developed by the user. At the end of the implementation of the code by the user, the "Client" module records the version of the code developed, holds its compilation and interprets its parameters. After interpreting the parameters, the "Client" module can automatically generate a GUI which will get values ​​for input parameters from user code.
 
-h2. Installation
+### Installation
 
-h3. Requirements
+#### Requirements
 
 Below is the requirements that must be satisfied before downloading and installing the ProOF. The environment is available for Windows and UNIX based operating systems, and the requirements are the same for both. For developers who will use the ProOF in both programming languages ​​C + + and Java must also meet the same requirements, however in some specific case specific requirements are shown only to users of C++ or Java.
 
-# *Minimum* : Need at least 200 MB of RAM and 50 MB of free disk space.
-# *To* ( *Windows* and *UNIX*) : it takes the "Java SE Development Kit 7":http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnpt installed.
-# *ProOF C++* : you need to install a compiler for the C++ language.
-## *Windows* : recommended to use the "MinGW":http://sourceforge.net/projects/mingw/files/ compiler.
-## *UNIX* : most UNIX based operating systems already come with a C++ native compiler, so this step may not exist.
-# *ProOF Java* : a compiler for the Java language must be installed, the *Java SE Development Kit 7* in step 2 already installed a  Java compiler.
-# *All* : you must configure the compilers C++ and Java in the environment variables for your operating system,  (Windows and UNIX).
-# *All* : [[english#Download|download]] the ProOF.
+* **Minimum** : Need at least 200 MB of RAM and 50 MB of free disk space.
+* **To** ( **Windows** and **UNIX**) : it takes the [Java SE Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnpt) installed.
+* **ProOF C++** : you need to install a compiler for the C++ language.
+    * **Windows** : recommended to use the [MinGW](http://sourceforge.net/projects/mingw/files/) compiler.
+    * **UNIX** : most UNIX based operating systems already come with a C++ native compiler, so this step may not exist.
+* **ProOF Java** : a compiler for the Java language must be installed, the *Java SE Development Kit 7* in step 2 already installed a  Java compiler.
+* **All** : you must configure the compilers C++ and Java in the environment variables for your operating system,  (Windows and UNIX).
+* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Download) the ProOF.
 
-h3. Steps for installation
+#### Steps for installation
 
 Will be available soon...
 
-h2. Download
+### Download
 
 
-h3. Last version
+#### Last version
 
 For developers who use a "Git":http://git-scm.com/about/ controller versions, the current development version of *ProOF* can be obtained"here":http://lcrserver.icmc.usp.br/projects/release
 
