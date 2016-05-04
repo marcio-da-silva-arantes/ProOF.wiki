@@ -4,7 +4,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Information
 
-* Last version: [**ProOF 2.4**](#Last version)
+* Last version: [**ProOF 2.4**](https://github.com/marcio-da-silva-arantes/ProOF/wiki#last-version)
 * Last update of the page: **May 04, 2016**
 * This page is online since: **June 13, 2013**
 
@@ -18,15 +18,15 @@ ProOF is a computational tool developed to assist professionals in implementing 
 ### Content
  
 1. [Introduction](https://github.com/marcio-da-silva-arantes/ProOF/wiki#introduction)
-    *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#It used for?)
-    *  [Main features](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Main features)
-    *  [Overview](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Overview)
-1. [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Requirements)
-1. [Download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Download)
-    *  [Last version](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Last version)
-1. [Steps for installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Steps for installation)
-1. [Tutorials](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Tutorials)
-1. [Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Publications)
+    *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#it-used-for?)
+    *  [Main features](https://github.com/marcio-da-silva-arantes/ProOF/wiki#main-features)
+    *  [Overview](https://github.com/marcio-da-silva-arantes/ProOF/wiki#overview)
+1. [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#requirements)
+1. [Download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#download)
+    *  [Last version](https://github.com/marcio-da-silva-arantes/ProOF/wiki#last-version)
+1. [Steps for installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#steps-for-installation)
+1. [Tutorials](https://github.com/marcio-da-silva-arantes/ProOF/wiki#tutorials)
+1. [Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)
 
 ### Graphical abstract
 
