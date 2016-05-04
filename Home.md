@@ -67,11 +67,11 @@ Below is the requirements that must be satisfied before downloading and installi
     * **UNIX** : most UNIX based operating systems already come with a C++ native compiler, so this step may not exist.
 * **ProOF Java** : a compiler for the Java language must be installed, the *Java SE Development Kit 7* in step 2 already installed a  Java compiler.
 * **All** : you must configure the compilers C++ and Java in the environment variables for your operating system,  (Windows and UNIX).
-* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/) the ProOF.
+* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest) the ProOF.
 
 #### Steps for installation
 
-1. Download the ProOF on [https://github.com/marcio-da-silva-arantes/ProOF/](https://github.com/marcio-da-silva-arantes/ProOF/).
+1. Download the ProOF on [https://github.com/marcio-da-silva-arantes/ProOF/releases/latest](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest).
 1. Configure the javac compiler in path of your operating system.
 1. If you are using IBM Ilog Cplex then:
     * Copy the cplex.jar form IBM Ilog Cplex directory instalation to ./ProOFJava/lib/ directory
