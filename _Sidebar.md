@@ -12,6 +12,7 @@
 * Claudio F. M. Toledo
 * André Missaglia
 * Marcelo Hossomi
+* Jesimar S. Arantes
 
 ### Content
  
