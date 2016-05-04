@@ -2,7 +2,7 @@
 
 ## Information
 
-* Last version: [**ProOF 2.4**](https://github.com/marcio-da-silva-arantes/ProOF/)
+* Last version: [**ProOF 2.4.0**](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest)
 * Last update: **May 04, 2016**
 * Online since: **June 13, 2013**
 
