@@ -1,6 +1,6 @@
-h1. Welcome to the homepage of ProOF
+# Welcome to the homepage of ProOF
 
-h3. Information
+### Information
 
 Last version: [[english#Last version| *ProOF 1.0* ]]
 Last update of the page: *April 26, 2014* 
