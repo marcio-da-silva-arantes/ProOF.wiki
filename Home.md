@@ -30,6 +30,8 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ![Graphical abstract](https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/project-proof6.png)
 
+***
+
 ### Introduction
 
 The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
@@ -77,6 +79,8 @@ The ProOF allows for its users the development of code in different programming 
 
 Thus the user must implement your code by according with the steps previously defined in Abstract module for one of the programing languages. These steps enable the Client module to communicate properly with the codes developed by the user. At the end of the implementation of the code by the user, the Client module records the version of the code developed, holds its compilation and interprets its parameters. After interpreting the parameters, the Client module can automatically generate a GUI which will get values ​​for input parameters from user code.
 
+***
+
 ### Installation
 
 #### Requirements
@@ -95,6 +99,8 @@ Below is the requirements that must be satisfied before downloading and installi
 #### Steps for installation
 
 Will be available soon...
+
+***
 
 ### Publications
 
