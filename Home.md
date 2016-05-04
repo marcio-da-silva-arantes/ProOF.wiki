@@ -1,12 +1,12 @@
 ## Welcome to the homepage of ProOF
 
+ProOF is a computational tool developed to assist professionals in implementing optimization methods and problem solving. The tool can be considered as a development environment (framework) and focuses primarily on guiding the implementation of computational methods and varied problems using the paradigm as object-oriented programming.
+
 ### Information
 
-[[english#Last version| *ProOF 1.0* ]]
-
-Last version: [curriculum lattes](http://lattes.cnpq.br/3242701534602412) 
-Last update of the page: *April 26, 2014* 
-This page is online since: *13 June 2013*
+* Last version: [ProOF 2.4](#Last version)
+* Last update of the page: *April 26, 2014* 
+* This page is online since: *13 June 2013*
 
 ### Team
 
@@ -33,10 +33,7 @@ h2. Graphical abstract
 
 !{width: 100%}http://lcrserver.icmc.usp.br/attachments/download/207/project-proof6.png!
 
-
 h2. Introduction
-
-ProOF is a computational tool developed to assist professionals in implementing optimization methods and problem solving. The tool can be considered as a development environment (framework) and focuses primarily on guiding the implementation of computational methods and varied problems using the paradigm as object-oriented programming.
 
 The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([[english#Publications| publications]]) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
 
