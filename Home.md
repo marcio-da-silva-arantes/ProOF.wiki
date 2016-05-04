@@ -94,7 +94,7 @@ Below is the requirements that must be satisfied before downloading and installi
     * **UNIX** : most UNIX based operating systems already come with a C++ native compiler, so this step may not exist.
 * **ProOF Java** : a compiler for the Java language must be installed, the *Java SE Development Kit 7* in step 2 already installed a  Java compiler.
 * **All** : you must configure the compilers C++ and Java in the environment variables for your operating system,  (Windows and UNIX).
-* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#download) the ProOF.
+* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/) the ProOF.
 
 #### Steps for installation
 
