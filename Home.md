@@ -17,7 +17,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Content
  
-1. [Introduction](#Introduction)
+1. [Introduction](wiki#Introduction)
     *  [It used for?](#It used for?)
     *  [Main features](#Main features)
     *  [Overview](#Overview)
