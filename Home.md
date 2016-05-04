@@ -18,7 +18,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 ### Content
  
 1. [Introduction](https://github.com/marcio-da-silva-arantes/ProOF/wiki#introduction)
-    *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#it-used-for?)
+    *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#it-used-for)
     *  [Main features](https://github.com/marcio-da-silva-arantes/ProOF/wiki#main-features)
     *  [Overview](https://github.com/marcio-da-silva-arantes/ProOF/wiki#overview)
 1. [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#requirements)
