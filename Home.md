@@ -4,7 +4,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Information
 
-* Last version: [**ProOF 2.4**](https://github.com/marcio-da-silva-arantes/ProOF/wiki#last-version)
+* Last version: [**ProOF 2.4**](https://github.com/marcio-da-silva-arantes/ProOF/)
 * Last update of the page: **May 04, 2016**
 * This page is online since: **June 13, 2013**
 
@@ -21,11 +21,9 @@ ProOF is a computational tool developed to assist professionals in implementing 
     *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#it-used-for)
     *  [Main features](https://github.com/marcio-da-silva-arantes/ProOF/wiki#main-features)
     *  [Overview](https://github.com/marcio-da-silva-arantes/ProOF/wiki#overview)
-1. [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#requirements)
-1. [Download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#download)
-    *  [Last version](https://github.com/marcio-da-silva-arantes/ProOF/wiki#last-version)
-1. [Steps for installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#steps-for-installation)
-1. [Tutorials](https://github.com/marcio-da-silva-arantes/ProOF/wiki#tutorials)
+1. [Instalation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#instalation)
+    *  [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#requirements)
+    *  [Steps for installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#steps-for-installation)
 1. [Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)
 
 ### Graphical abstract
