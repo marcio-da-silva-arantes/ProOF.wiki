@@ -72,7 +72,7 @@ The main contributions of this environment and that differentiate it from other 
 
 #### Overview
 
-The ProOF allows for its users the development of code in different programming languages. The structure of the ProOF is composed of two types of modules, called Client and Abstract. The Client module contain a set of classes, implemented in Java, responsible for tasks that enable the execution and integration of user code with other codes already implemented. Abstract are several distinct modules, each of which contains codes implemented in different the programming languages ​​supported by ProOF. Currently, the proof supports the programming languages ​​Java and C++. The Abstract modules are responsible for formatting the input and output of the code developed by the user so they can be interpreted by the Client module. Soon, the Abstract module provides the interface with which the user code developed in a particular language will communicate with Client module in Java. The figure below illustrates the current structure of ProOF, where the module Client  interacts with the Abstract  modules already developed in C++ and Java.
+The ProOF allows for its users the development of code in different programming languages. The structure of the ProOF is composed of two types of modules, called Client and Abstract. The Client module contain a set of classes, implemented in Java, responsible for tasks that enable the execution and integration of user code with other codes already implemented. Abstract are several distinct modules, each of which contains codes implemented in different the programming languages ​​supported by ProOF. Currently, the ProOF supports the programming languages ​​Java and C++. The Abstract modules are responsible for formatting the input and output of the code developed by the user so they can be interpreted by the Client module. Soon, the Abstract module provides the interface with which the user code developed in a particular language will communicate with Client module in Java. The figure below illustrates the current structure of ProOF, where the module Client  interacts with the Abstract  modules already developed in C++ and Java.
 
 <img src="https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/proof-modules.png" align="center" width="600" >
 
@@ -84,7 +84,7 @@ Thus the user must implement your code by according with the steps previously de
 
 #### Requirements
 
-Below is the requirements that must be satisfied before downloading and installing the ProOF. The environment is available for Windows and UNIX based operating systems, and the requirements are the same for both. For developers who will use the ProOF in both programming languages ​​C + + and Java must also meet the same requirements, however in some specific case specific requirements are shown only to users of C++ or Java.
+Below is the requirements that must be satisfied before downloading and installing the ProOF. The environment is available for Windows and UNIX based operating systems, and the requirements are the same for both. For developers who will use the ProOF in both programming languages ​​C++ and Java must also meet the same requirements, however in some specific case specific requirements are shown only to users of C++ or Java.
 
 * **Minimum** : Need at least 200 MB of RAM and 50 MB of free disk space.
 * **To** ( **Windows** and **UNIX**) : it takes the [Java SE Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnpt) installed.
@@ -97,7 +97,12 @@ Below is the requirements that must be satisfied before downloading and installi
 
 #### Steps for installation
 
-Will be available soon...
+1. Download the ProOF on [https://github.com/marcio-da-silva-arantes/ProOF/](https://github.com/marcio-da-silva-arantes/ProOF/).
+1. Configure the javac compiler in path of your operating system.
+1. If you are using IBM Ilog Cplex then:
+    * Copy the cplex.jar form IBM Ilog Cplex directory instalation to ./ProOFJava/lib/ directory
+    * Then copy the path cplex binaries (/bin/) in ./languages/Java.cfg (see this file Java.cfg)
+1. It's Alright, enjoy. 
 
 ***
 
