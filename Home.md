@@ -2,8 +2,6 @@
 
 ProOF (**Pro**fessional **O**ptimization **F**ramework) is a computational tool developed to assist professionals in implementing optimization methods and problem solving. The tool can be considered as a development environment (framework) and focuses primarily on guiding the implementation of computational methods and varied problems using the paradigm as object-oriented programming.
 
-### Graphical abstract
-
 ![Graphical abstract](https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/project-proof6.png)
 
 ***
