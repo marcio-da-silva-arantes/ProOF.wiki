@@ -4,7 +4,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Information
 
-* Last version: [ProOF 2.4](#Last version)
+* Last version: [***ProOF 2.4***](#Last version)
 * Last update of the page: ***May 04, 2016*** 
 * This page is online since: ***June 13, 2013***
 
