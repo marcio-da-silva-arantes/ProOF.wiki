@@ -2,30 +2,6 @@
 
 ProOF (**Pro**fessional **O**ptimization **F**ramework) is a computational tool developed to assist professionals in implementing optimization methods and problem solving. The tool can be considered as a development environment (framework) and focuses primarily on guiding the implementation of computational methods and varied problems using the paradigm as object-oriented programming.
 
-### Information
-
-* Last version: [**ProOF 2.4**](https://github.com/marcio-da-silva-arantes/ProOF/)
-* Last update of the page: **May 04, 2016**
-* ProOF is online since: **June 13, 2013**
-
-### Team
-
-* Márcio S. Arantes ( marcio@icmc.usp.br, [curriculum lattes](http://lattes.cnpq.br/3242701534602412))
-* Claudio F. M. Toledo ( claudio@icmc.usp.br, [curriculum lattes](http://lattes.cnpq.br/0359360551958223))
-* André Missaglia ( andre.missaglia@gmail.com, [curriculum lattes](http://lattes.cnpq.br/5039202670475899))
-* Marcelo Hossomi ( marcelo.hossomi@gmail.com )
-
-### Content
- 
-1. [Introduction](https://github.com/marcio-da-silva-arantes/ProOF/wiki#introduction)
-    *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#it-used-for)
-    *  [Main features](https://github.com/marcio-da-silva-arantes/ProOF/wiki#main-features)
-    *  [Overview](https://github.com/marcio-da-silva-arantes/ProOF/wiki#overview)
-1. [Installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#installation)
-    *  [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#requirements)
-    *  [Steps for installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#steps-for-installation)
-1. [Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)
-
 ### Graphical abstract
 
 ![Graphical abstract](https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/project-proof6.png)
