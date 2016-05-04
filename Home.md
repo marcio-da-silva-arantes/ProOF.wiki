@@ -16,24 +16,24 @@ ProOF is a computational tool developed to assist professionals in implementing 
 * Marcelo Hossomi ( marcelo.hossomi@gmai,l.com)
 
 ### Content
+ 
+1. [Introduction](#Introduction)
+    *  [It used for?](#It used for?)
+    *  [Main features](#Main features)
+    *  [Overview](#Overview)
+1. [Requirements](#Requirements)
+1. [Download](#Download)
+    *  [Last version](#Last version)
+1. [Steps for installation](#Steps for installation)
+1. [Tutorials](#Tutorials)
+1. [Publications](#Publications)
 
-# [[english#Introduction| *Introduction* ]]
-## [[english#It used for?|It used for?]]
-## [[english#Main features|Main features]]
-## [[english#Overview|Overview]]
-# [[english#Requirements| *Requirements* ]]
-# [[english#Download| *Download* ]]
-## [[english#Last version|Last version]]
-# [[english#Steps for installation| *Steps for installation* ]]
-# [[english#Tutorials| *Tutorials* ]]
-# [[english#Publications| *Publications* ]]
-
-h2. Graphical abstract
+### Graphical abstract
 
 
 !{width: 100%}http://lcrserver.icmc.usp.br/attachments/download/207/project-proof6.png!
 
-h2. Introduction
+### Introduction
 
 The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([[english#Publications| publications]]) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
 
