@@ -8,10 +8,10 @@
 
 ### Team
 
-* Márcio S. Arantes ( marcio@icmc.usp.br, [curriculum lattes](http://lattes.cnpq.br/3242701534602412))
-* Claudio F. M. Toledo ( claudio@icmc.usp.br, [curriculum lattes](http://lattes.cnpq.br/0359360551958223))
-* André Missaglia ( andre.missaglia@gmail.com, [curriculum lattes](http://lattes.cnpq.br/5039202670475899))
-* Marcelo Hossomi ( marcelo.hossomi@gmail.com )
+* Márcio S. Arantes
+* Claudio F. M. Toledo
+* André Missaglia
+* Marcelo Hossomi
 
 ### Content
  
