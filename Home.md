@@ -18,15 +18,15 @@ ProOF is a computational tool developed to assist professionals in implementing 
 ### Content
  
 1. [Introduction](https://github.com/marcio-da-silva-arantes/ProOF/wiki#introduction)
-    *  [It used for?](#It used for?)
-    *  [Main features](#Main features)
-    *  [Overview](#Overview)
-1. [Requirements](#Requirements)
-1. [Download](#Download)
-    *  [Last version](#Last version)
-1. [Steps for installation](#Steps for installation)
-1. [Tutorials](#Tutorials)
-1. [Publications](#Publications)
+    *  [It used for?](https://github.com/marcio-da-silva-arantes/ProOF/wiki#It used for?)
+    *  [Main features](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Main features)
+    *  [Overview](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Overview)
+1. [Requirements](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Requirements)
+1. [Download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Download)
+    *  [Last version](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Last version)
+1. [Steps for installation](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Steps for installation)
+1. [Tutorials](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Tutorials)
+1. [Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Publications)
 
 ### Graphical abstract
 
@@ -36,7 +36,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([[english#Publications| publications]]) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
 
-h3. It used for?
+#### It used for?
 
 The environment is mainly used to guide the development of new problems and optimization methods.
 The ProOF does not limit the scope of the problems to be encoded and can be used for mono and multi-objective problems, also frees the domain representation of the space of variables. So we can solve using the ProOF problems with continuous, discrete or mixed variable problems. Below are some examples of known problems and that can be encoded using the ProOF:
@@ -61,7 +61,7 @@ The environment does not restrict the type of approach to be used as resolution 
 * hybrid methods
 
 
-h3. Main features
+#### Main features
 
 The main contributions of this environment and that differentiate it from other tools are:
 
@@ -71,7 +71,7 @@ The main contributions of this environment and that differentiate it from other 
 * Generate a Graphical User Interface (GUI) for automatic parameterization methods entered by the user.
 
 
-h3. Overview
+#### Overview
 
 The ProOF allows for its users the development of code in different programming languages. The structure of the ProOF is composed of two types of modules, called Client and Abstract. The Client module contain a set of classes, implemented in Java, responsible for tasks that enable the execution and integration of user code with other codes already implemented. Abstract are several distinct modules, each of which contains codes implemented in the programming languages ​​supported by ProOF. Currently, the proof supports the programming languages ​​Java and C++. The Abstract modules are responsible for formatting the input and output of the code developed by the user so they can be interpreted by the Client module. Soon, the Abstract module provides the interface with which the user code developed in a particular language will communicate with Client module in Java. The figure below illustrates the current structure of ProOF, where the module Client  interacts with the Abstract  modules already developed in C++ and Java.
 
