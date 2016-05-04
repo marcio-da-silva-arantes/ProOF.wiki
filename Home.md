@@ -1,19 +1,19 @@
 ## Welcome to the homepage of ProOF
 
-ProOF is a computational tool developed to assist professionals in implementing optimization methods and problem solving. The tool can be considered as a development environment (framework) and focuses primarily on guiding the implementation of computational methods and varied problems using the paradigm as object-oriented programming.
+ProOF (**Pro**fessional **O**ptimization **F**ramework) is a computational tool developed to assist professionals in implementing optimization methods and problem solving. The tool can be considered as a development environment (framework) and focuses primarily on guiding the implementation of computational methods and varied problems using the paradigm as object-oriented programming.
 
 ### Information
 
 * Last version: [**ProOF 2.4**](https://github.com/marcio-da-silva-arantes/ProOF/)
 * Last update of the page: **May 04, 2016**
-* This page is online since: **June 13, 2013**
+* ProOF is online since: **June 13, 2013**
 
 ### Team
 
 * Márcio S. Arantes ( marcio@icmc.usp.br, [curriculum lattes](http://lattes.cnpq.br/3242701534602412))
 * Claudio F. M. Toledo ( claudio@icmc.usp.br, [curriculum lattes](http://lattes.cnpq.br/0359360551958223))
 * André Missaglia ( andre.missaglia@gmail.com, [curriculum lattes](http://lattes.cnpq.br/5039202670475899))
-* Marcelo Hossomi ( marcelo.hossomi@gmai,l.com)
+* Marcelo Hossomi ( marcelo.hossomi@gmail.com )
 
 ### Content
  
@@ -34,21 +34,21 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Introduction
 
-The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
+The tool incorporates at the same environment the key features found in other literature tools, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI) for automatic parameterization methods entered by the user. Some published studies ([Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
 
 #### It used for?
 
 The environment is mainly used to guide the development of new problems and optimization methods.
-The ProOF does not limit the scope of the problems to be encoded and can be used for mono and multi-objective problems, also frees the domain representation of the space of variables. So we can solve using the ProOF problems with continuous, discrete or mixed variable problems. Below are some examples of known problems and that can be encoded using the ProOF:
+The ProOF does not limit the scope of the problems to be encoded and can be used for mono and multi-objective problems, also makes free the variables domain representation. So we can solve using the ProOF problems with continuous, discrete or mixed variable problems. Below are some examples of known problems and that can be encoded using the ProOF:
 
 * traveling salesman problem
 * knapsack problem
 * minimization of circuits
 * multimodal functions
-* mono or multi-objective problems
 * vehicle routing problem
 * cutting and packing problems
-* lot size and scheduling problems
+* general mono or multi-objective problems
+* general lot size and scheduling problems
 
 The environment does not restrict the type of approach to be used as resolution method, because it allows code heuristics, meta-heuristics and exact methods. Some common examples of methods and techniques used to solve optimization problems are listed below.
 
@@ -59,7 +59,6 @@ The environment does not restrict the type of approach to be used as resolution 
 * evolutionary algorithms: genetic algorithm, clonal selection algorithm, genetic programming 
 * swarm intelligence algorithm: ant colony, particle swarm optimization
 * hybrid methods
-
 
 #### Main features
 
@@ -73,7 +72,7 @@ The main contributions of this environment and that differentiate it from other 
 
 #### Overview
 
-The ProOF allows for its users the development of code in different programming languages. The structure of the ProOF is composed of two types of modules, called Client and Abstract. The Client module contain a set of classes, implemented in Java, responsible for tasks that enable the execution and integration of user code with other codes already implemented. Abstract are several distinct modules, each of which contains codes implemented in the programming languages ​​supported by ProOF. Currently, the proof supports the programming languages ​​Java and C++. The Abstract modules are responsible for formatting the input and output of the code developed by the user so they can be interpreted by the Client module. Soon, the Abstract module provides the interface with which the user code developed in a particular language will communicate with Client module in Java. The figure below illustrates the current structure of ProOF, where the module Client  interacts with the Abstract  modules already developed in C++ and Java.
+The ProOF allows for its users the development of code in different programming languages. The structure of the ProOF is composed of two types of modules, called Client and Abstract. The Client module contain a set of classes, implemented in Java, responsible for tasks that enable the execution and integration of user code with other codes already implemented. Abstract are several distinct modules, each of which contains codes implemented in different the programming languages ​​supported by ProOF. Currently, the proof supports the programming languages ​​Java and C++. The Abstract modules are responsible for formatting the input and output of the code developed by the user so they can be interpreted by the Client module. Soon, the Abstract module provides the interface with which the user code developed in a particular language will communicate with Client module in Java. The figure below illustrates the current structure of ProOF, where the module Client  interacts with the Abstract  modules already developed in C++ and Java.
 
 <img src="https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/proof-modules.png" align="center" width="600" >
 
