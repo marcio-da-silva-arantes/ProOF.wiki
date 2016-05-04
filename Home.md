@@ -30,8 +30,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Graphical abstract
 
-
-!{width: 100%}http://lcrserver.icmc.usp.br/attachments/download/207/project-proof6.png!
+![Graphical abstract](https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/project-proof6.png)
 
 ### Introduction
 
