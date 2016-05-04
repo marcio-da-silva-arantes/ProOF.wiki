@@ -34,7 +34,7 @@ ProOF is a computational tool developed to assist professionals in implementing 
 
 ### Introduction
 
-The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([[english#Publications| publications]]) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
+The tool incorporates the same environment as the key features found in other tools of literature, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI ) for automatic parameterization methods entered by the user. Some published studies ([Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
 
 #### It used for?
 
@@ -77,7 +77,7 @@ The ProOF allows for its users the development of code in different programming 
 
 <img src="https://raw.githubusercontent.com/marcio-da-silva-arantes/ProOF/master/wiki/proof-modules.png" align="center" width="600" >
 
-Thus the user must implement your code by according with the steps previously defined in Abstract module for one of the programing languages. These steps enable the "Client" module to communicate properly with the codes developed by the user. At the end of the implementation of the code by the user, the "Client" module records the version of the code developed, holds its compilation and interprets its parameters. After interpreting the parameters, the "Client" module can automatically generate a GUI which will get values ​​for input parameters from user code.
+Thus the user must implement your code by according with the steps previously defined in Abstract module for one of the programing languages. These steps enable the Client module to communicate properly with the codes developed by the user. At the end of the implementation of the code by the user, the Client module records the version of the code developed, holds its compilation and interprets its parameters. After interpreting the parameters, the Client module can automatically generate a GUI which will get values ​​for input parameters from user code.
 
 ### Installation
 
@@ -92,51 +92,23 @@ Below is the requirements that must be satisfied before downloading and installi
     * **UNIX** : most UNIX based operating systems already come with a C++ native compiler, so this step may not exist.
 * **ProOF Java** : a compiler for the Java language must be installed, the *Java SE Development Kit 7* in step 2 already installed a  Java compiler.
 * **All** : you must configure the compilers C++ and Java in the environment variables for your operating system,  (Windows and UNIX).
-* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#Download) the ProOF.
+* **All** : [download](https://github.com/marcio-da-silva-arantes/ProOF/wiki#download) the ProOF.
 
 #### Steps for installation
 
 Will be available soon...
 
-### Download
-
-
-#### Last version
-
-For developers who use a "Git":http://git-scm.com/about/ controller versions, the current development version of *ProOF* can be obtained"here":http://lcrserver.icmc.usp.br/projects/release
-
-Another option is to download one of the versions of the ProOF directly. The full version is available for download below, you can also download only the necessary modules separately. Users wishing to use the environment only in C++ just need to download Client and Abstract C++  modules, users who use only the Java language need to download  Client and Abstract Java modules.
-
-# "ProOF 1.0":http://lcrserver.icmc.usp.br/attachments/download/284/ProOF.zip (*All Modules*)
-# "ProOF-Client 1.0":http://lcrserver.icmc.usp.br/attachments/download/281/ProOFClient.zip (Module *Client*)
-# "ProOF-C++ 1.0":http://lcrserver.icmc.usp.br/attachments/download/280/ProjectCpp.zip (Module *C++*)
-# "ProOF-Java 1.0":http://lcrserver.icmc.usp.br/attachments/download/279/ProOFJava.zip (Module *Java*)
-# ProOF-Server 1.0 (Module Server, will be available soon...)
-# ProOF-Slave 1.0 (Module Slave, will be available soon...)
-
-h2. Tutorials
-
-The tutorial in PDF usability of the ProOF can be downloaded from the link below.
-
-"Quick tutorial introduction to the tool":http://lcrserver.icmc.usp.br/attachments/download/206/ProOF-Tutorial.pdf
-
-# Tutorial-Client 1.0 (Tutorial: Overview and Client module, will be available soon...)
-# "Tutorial-C++ 1.0":http://lcrserver.icmc.usp.br/attachments/download/206/ProOF-Tutorial.pdf (Tutorial: *C++* module)
-# Tutorial-Java 1.0 (Tutorial: Java module, will be available soon...)
-# Tutorial-Server 1.0 (Tutorial: Server and Slave modules, will be available soon...)
-
-
-h2. Publications
+### Publications
 
 Some publications which was used the ProOF for code development are listed below.
 
-h3. Full papers published in journals
+#### Full papers published in journals
 
 > C. F. M. Toledo, M. S. Arantes, R. R. R. Oliveria, A. C. B. Delbem, A hybrid cGA applied to the MLCLSP with overtime, In: ACM Applied Computing Review, 2013.
 
 > C. F. M. Toledo, M. S. Arantes, R. R. R. Oliveria, B. Almada-Lobo, Glass container production scheduling through hybrid multi-population based evolutionary algorithm, In: Applied Soft Computing, 2013.
 
-h3. Complete works published in proceedings of conferences
+#### Complete works published in proceedings of conferences
 
 > C. F. M. Toledo, M. S. Arantes, R. R. R. Oliveria, A. C. B. Delbem, A hybrid compact genetic algorithm applied to the multi-level capacitated lot sizing problem, In: ACM Symposium on Applied Computing, Coimbra, 2013.
 
