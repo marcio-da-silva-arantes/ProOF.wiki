@@ -8,7 +8,7 @@ ProOF (**Pro**fessional **O**ptimization **F**ramework) is a computational tool 
 
 ### Introduction
 
-The tool incorporates at the same environment the key features found in other literature tools, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI) for automatic parameterization methods entered by the user. Some published studies ([Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)) attest to the robustness of the tool, to incorporate the ProOF some methods that have been used for optimization and real problems.
+The tool incorporates at the same environment the key features found in other literature tools, guide the implementation of methods and problem solving with high reuse of code, supports generating code in different programming languages ​​and maintains a Graphical User Interface (GUI) for automatic parameterization methods entered by the user. Some published studies ([Publications](https://github.com/marcio-da-silva-arantes/ProOF/wiki#publications)) attest to the robustness of the tool, to incorporate in the ProOF some optimization methods and real world problem solving.
 
 #### It used for?
 
