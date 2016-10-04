@@ -102,8 +102,8 @@ Some publications which was used the ProOF for code development are listed below
 
 #### Get Started with CPLEX Studio 12.63
 
-* **Presentation** : [pdf](https://github.com/marcio-da-silva-arantes/ProOF/blob/master/Mini-courses/presentation.pdf).
-* **Example Java** : [code](https://github.com/marcio-da-silva-arantes/ProOF/blob/master/Mini-courses/Example.zip).
-* **Project** : [pdf](https://github.com/marcio-da-silva-arantes/ProOF/blob/master/Mini-courses/TSP.pdf).
-* **TSP Java** : [code](https://github.com/marcio-da-silva-arantes/ProOF/blob/master/Mini-courses/TSP.zip).
+* **Presentation** : [pdf](https://github.com/marcio-da-silva-arantes/ProOF/raw/master/Mini-courses/presentation.pdf).
+* **Example Java** : [code](https://github.com/marcio-da-silva-arantes/ProOF/raw/master/Mini-courses/Example.zip).
+* **Project** : [pdf](https://github.com/marcio-da-silva-arantes/ProOF/raw/master/Mini-courses/TSP.pdf).
+* **TSP Java** : [code](https://github.com/marcio-da-silva-arantes/ProOF/raw/master/Mini-courses/TSP.zip).
 
