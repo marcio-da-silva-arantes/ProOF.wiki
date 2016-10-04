@@ -97,3 +97,13 @@ Some publications which was used the ProOF for code development are listed below
 > C. F. M. Toledo, M. Y. B. Hossomi, M. S. Arantes, P. M. França, Genetic algorithm, MIP and improvement heuristic applied to the MLCLP with backlogging. In: IEEE Congress on Evolutionary Computation, Cancun, 2013.
 
 > C. F. M. Toledo, J. M. G. Lima, M. S. Arantes, A multi-population genetic algorithm approach for PID controller auto-tuning, In: IEEE Conference on Emerging Technologies & Factory Automation, Krakow, 2012.
+
+### Mini courses
+
+#### Get Started with CPLEX Studio 12.63
+
+* **Presentation** : [pdf](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest).
+* **Example Java** : [code](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest).
+* **Project** : [pdf](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest).
+* **TSP Java** : [code](https://github.com/marcio-da-silva-arantes/ProOF/releases/latest).
+
