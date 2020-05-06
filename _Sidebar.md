@@ -10,6 +10,7 @@
 
 * Márcio S. Arantes
 * Claudio F. M. Toledo
+* Flaviana M. S. Amorim
 * André Missaglia
 * Marcelo Hossomi
 * Jesimar S. Arantes
